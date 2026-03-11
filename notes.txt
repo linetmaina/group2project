@@ -1,0 +1,10 @@
+Group 2 Assignment Notes
+
+Project name: myproject2
+
+Tasks we've completed:
+- Created project folder
+- Initialized Git repository
+- Created 3 files (README.md, app.js, notes.txt)
+- Created a feature branch
+- Added new files and commits
